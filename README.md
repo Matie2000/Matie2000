@@ -9,6 +9,7 @@ Computer Science student in Warsaw (VIZJA University, 2nd year). Java is my main
 | [grant-deadline-tracker](https://github.com/Matie2000/grant-deadline-tracker) | REST API for tracking grant applications and deadlines, with a strict status workflow and 60 tests | Java 21, Spring Boot, JPA, Flyway, JUnit 5 |
 | AI grant and deadline assistant (private, client work) | Telegram bot and web app a municipal agency has used daily since July 2026: hybrid search over 600+ documents, document generation, about 700 tests. Described in my [portfolio](https://github.com/Matie2000/portfolio) | Python, SQL, FastAPI, Claude API |
 | [roblox-game](https://github.com/Matie2000/roblox-game) | Multiplayer game with server-side saves, an in-game economy and levels generated from code | Luau, Rojo |
+| [monkey-typer](https://github.com/Matie2000/monkey-typer) | Typing game: the rules are separated from rendering and unit tested; CI builds on Linux and macOS | C++17, SFML 3, CMake |
 | [java-coursework](https://github.com/Matie2000/java-coursework) | Template-method order processing and a `Thread` vs `Runnable` start-up benchmark | Java |
 | [java-equipment-rental](https://github.com/Matie2000/java-equipment-rental) · [java-gym-membership-plans](https://github.com/Matie2000/java-gym-membership-plans) | Object-oriented programming coursework | Java, Maven |
 
