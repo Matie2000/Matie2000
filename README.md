@@ -6,6 +6,7 @@ Computer Science student in Warsaw (VIZJA University, 2nd year). Java is my main
 
 | Project | What it is | Stack |
 |---|---|---|
+| [mini-sql-engine](https://github.com/Matie2000/mini-sql-engine) | A SQL query engine over CSV files, written from scratch stage by stage: tokenizer, parser, executor, joins. In progress | Java 21, no libraries |
 | [grant-deadline-tracker](https://github.com/Matie2000/grant-deadline-tracker) | REST API for tracking grant applications and deadlines, with a strict status workflow and 60 tests | Java 21, Spring Boot, JPA, Flyway, JUnit 5 |
 | AI grant and deadline assistant (private, client work) | Telegram bot and web app a municipal agency has used daily since July 2026: hybrid search over 600+ documents, document generation, about 700 tests. Described in my [portfolio](https://github.com/Matie2000/portfolio) | Python, SQL, FastAPI, Claude API |
 | [roblox-game](https://github.com/Matie2000/roblox-game) | Multiplayer game with server-side saves, an in-game economy and levels generated from code | Luau, Rojo |
